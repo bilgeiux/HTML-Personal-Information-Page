@@ -1,0 +1,163 @@
+/* Genel Ayarlar */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f7f3;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #e3d5c4;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #d4c2a2;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #4a3b2c;
+    font-weight: bold;
+}
+
+header nav ul li a:hover {
+    color: #6b5845;
+}
+
+/* Ana Bölümler */
+main {
+    padding: 20px;
+}
+
+h2 {
+    color: #4a3b2c;
+}
+
+/* Galeri */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery-item {
+    text-align: center;
+    width: 200px;
+}
+
+.gallery-item img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+/* Tablo */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #d4c2a2;
+    padding: 10px;
+    text-align: center;
+}
+
+.sosyal-medya {
+    border: 1;
+    border-radius: 60px;
+    text-align: center;
+    background-color: #e3d5c4;
+    width: 300px;
+    height: 60px;
+    padding: 10px;
+    margin: 10px auto;
+}
+
+.sosyal-medya .link {
+    color: #201101;
+    transition: color 0.3s ease-in-out;
+}
+
+.sosyal-medya .link:hover {
+    color: rgb(58, 85, 23);
+}
+
+/* Ürünler için konteyner */
+.product-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+/* Ürün kutu modelinin temel düzeni */
+.product {
+    background-color: #fff;
+    width: 250px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;    
+}
+/* Ürün kutusuna fare ile geldiğinde büyüme efekti */
+.product:hover {
+    transform: scale(1.05);
+}
+/* Ürün görselleri */
+.product img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+/* Ürün başlıkları */
+.product h2 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Ürün açıklamaları */
+.product p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* Ürün fiyatları */
+.price {
+    font-size: 1.25em;
+    font-weight: bold;
+    color: #e67e22;
+}
+
+/* Footer */
+footer {
+    background-color: #e3d5c4;
+    padding: 10px;
+    text-align: center;
+}
